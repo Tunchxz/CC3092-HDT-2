@@ -1,0 +1,12 @@
+{
+  "epochs": 20,
+  "d_steps_per_g_step": 5,
+  "final_loss_G": 7.939624338213744,
+  "final_loss_D": 0.007123711399775197,
+  "final_D_real_mean": 0.9954150750719267,
+  "final_D_fake_mean": 0.002202419788083152,
+  "final_grad_norm_G": 65.56903533288303,
+  "final_diversity_std": 0.12731806933879852,
+  "elapsed_seconds": 784.9096024036407,
+  "device": "cpu"
+}
